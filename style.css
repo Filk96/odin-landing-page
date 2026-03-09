@@ -1,0 +1,262 @@
+/* ================= CONFIGURAÇÕES GERAIS ================= */
+
+/*
+Remove a margem padrão do navegador
+e define a fonte do site
+*/
+
+body{
+    margin:0;
+    font-family: Roboto, sans-serif;
+}
+
+
+
+/* ================= HEADER ================= */
+
+/*
+Header usa FLEXBOX porque eu quero
+logo na esquerda e links na direita
+*/
+
+.header{
+    background:#1F2937;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+
+    padding:20px 150px;
+}
+
+
+/* Logo do site */
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+
+/*
+Remove as bolinhas da lista
+e coloca os links lado a lado
+*/
+
+.links{
+    list-style:none;
+
+    display:flex;
+    gap:20px;
+
+    color:#E5E7EB;
+}
+
+
+
+/* ================= HERO ================= */
+
+/*
+Essa é a seção principal do topo.
+Usei flexbox para colocar texto e imagem lado a lado.
+*/
+
+.hero{
+    background:#1F2937;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+
+    padding:100px 150px;
+}
+
+
+/* Área de texto */
+
+.hero-esquerda{
+    max-width:400px;
+}
+
+
+/* Título principal */
+
+.hero h1{
+    font-size:48px;
+    font-weight:900;
+}
+
+
+/* Texto secundário */
+
+.hero p{
+    color:#E5E7EB;
+}
+
+
+/* Botão */
+
+.hero button{
+    background:#3882F6;
+
+    border:none;
+    border-radius:5px;
+
+    padding:8px 25px;
+    color:white;
+
+    margin-top:10px;
+}
+
+
+/* Caixa simulando imagem */
+
+.hero-imagem{
+    background:gray;
+
+    width:450px;
+    height:200px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+
+/* ================= INFORMAÇÕES ================= */
+
+.informacoes{
+    text-align:center;
+    padding:50px;
+}
+
+
+/* Título da seção */
+
+.informacoes h2{
+    font-size:36px;
+    font-weight:900;
+    color:#1F2937;
+}
+
+
+
+/*
+Container dos cards
+Usamos flex para alinhar os cards lado a lado
+*/
+
+.cards{
+    display:flex;
+    justify-content:center;
+
+    gap:40px;
+
+    margin-top:40px;
+}
+
+
+
+/* Cada card */
+
+.card{
+    width:150px;
+}
+
+
+
+/* Quadrado azul */
+
+.quadrado{
+    width:150px;
+    height:150px;
+
+    border:3px solid #3882F6;
+    border-radius:10px;
+}
+
+
+
+/* ================= CITAÇÃO ================= */
+
+.citacao{
+    background:#E5E7EB;
+
+    padding:100px 300px;
+}
+
+
+
+/* Texto da citação */
+
+.texto-citacao{
+    font-size:36px;
+    font-style:italic;
+
+    color:#1F2937;
+}
+
+
+
+/* Nome do autor */
+
+.autor{
+    text-align:right;
+    font-weight:bold;
+}
+
+
+
+/* ================= CALL TO ACTION ================= */
+
+.cta{
+    padding:80px 150px;
+}
+
+
+
+/*
+Caixa azul da chamada para ação
+*/
+
+.caixa-cta{
+    background:#3882F6;
+    color:white;
+
+    padding:40px;
+
+    border-radius:10px;
+
+    display:flex;
+    justify-content:space-between;
+}
+
+
+
+/* Botão */
+
+.caixa-cta button{
+    background:#3882F6;
+
+    border:2px solid white;
+
+    color:white;
+
+    padding:5px 20px;
+
+    border-radius:5px;
+}
+
+
+
+/* ================= FOOTER ================= */
+
+.footer{
+    background:#1F2937;
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+}
